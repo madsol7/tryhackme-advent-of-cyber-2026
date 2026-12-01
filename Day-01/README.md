@@ -2,28 +2,36 @@
 
 ## Challenge overview
 
-**Room:** 
-Who's Home?
+**Room:** Who's Home?
 
-**Topic:** 
-Operating Systems
+**Topic:** Operating Systems – Windows Account Management
 
-**Difficulty:** 
-I found this room fairy easy
+**Difficulty:** Easy
+
 **Date completed:** 1 December 2026
 
-##  Objective
+## Objective
 
 - Understand what an operating system does and why it keeps track of user accounts.
-- Tell the difference between standard user and administrator accounts, and explain how groups and built-in accounts fit in.
-- Use Local Users and Groups and Event Viewer to review accounts, account creations and logins.
-- Spot a suspicious account and disable it.
+- Understand the difference between standard user and administrator accounts.
+- Learn how groups and built-in accounts fit into Windows account management.
+- Use Local Users and Groups and Event Viewer to review accounts, account creation and login activity.
+- Identify a suspicious account and understand how to disable it.
 
+## What I learned
 
-##  What I learned
+This room introduced me to Windows user account management and the importance of monitoring who has access to a computer.
 
-I was able to identify which hardware was suitable for specific tasks,the tasks helped me to understand the necessity of
-using hardware that is fit for the task
+I learned why operating systems distinguish between standard users and administrators, and how account permissions help protect systems.
 
+I also gained exposure to Local Users and Groups and Event Viewer, which can help identify account activity and potentially suspicious behaviour.
 
-*These are my personal learning notes from TryHackMe Advent of Cyber 2026.*
+## Personal reflection
+
+I found this room fairly easy to follow. It helped reinforce my understanding of operating systems and the importance of managing user accounts securely.
+
+## Further learning
+
+- Practise investigating Windows login events.
+- Learn more about Windows security groups and permissions.
+- Understand how SOC analysts use Windows Event Viewer during investigations.
