@@ -8,7 +8,7 @@
 
 **Difficulty:** Easy
 
-**Date completed:** 1 December 2026
+**Date completed:** 2 December 2026
 
 ## Objective
 
