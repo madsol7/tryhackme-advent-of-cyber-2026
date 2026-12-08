@@ -1,4 +1,4 @@
-# Day 05 – Advent of Cyber 2026
+# Day 06 – Advent of Cyber 2026
 
 ## Challenge overview
 
