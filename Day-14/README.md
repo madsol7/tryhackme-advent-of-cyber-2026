@@ -17,3 +17,7 @@
 - Learn the everyday habits that stop it: a password manager, MFA, and careful downloads
 - Watch a safe stand-in info stealer at work, and see a password manager shut it down
 ## What I learned / Personal reflections
+Types of Malware: Virus, worm, trojan, ransomware, spyware / info stealer, adware
+How info stealers work: Craxked software, fake downloads, ads and search results, wemail attachments and links
+The Havits that shut it down are using a password manager instead of your browser, turn on MFA/two-step verification and 
+be careful what you download.
