@@ -18,6 +18,4 @@ As someone developing towards a career in cybersecurity, particularly SOC Analys
 
 ## My goal
 
-To build practical cybersecurity knowledge, develop a portfolio of hands-on projects and work towards an entry-level SOC Analyst / Blue Team position.
-
-*This repository contains my own learning notes and reflections.*
+To build practical cybersecurity knowledge, develop a portfolio of hands-on projects and work towards an entry-level role
