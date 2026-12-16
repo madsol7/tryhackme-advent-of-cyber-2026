@@ -69,13 +69,3 @@ A non-browser client logged into the power grid admin page with a valid credenti
 
 **Fixes:** TLS and a second factor on the admin interface, take the panel off the open internet, and log or capture anything that can switch things off.
 
-## MITRE ATT&CK
-
-This mapping is the write-up author's own, not the room's.
-
-- **T1078 Valid Accounts:** real credential, no exploit.
-- **T1071.001 Web Protocols:** attacker actions sent over HTTP.
-- **T1489 Service Stop:** power cut from the admin page.
-- **T1040 Network Sniffing:** the attacker technique that the SOC's capture mirrors.
-- **T1592 Gather Victim Host Information:** weak fit, as it describes attackers profiling a victim, not defenders reading a User-Agent.
-
