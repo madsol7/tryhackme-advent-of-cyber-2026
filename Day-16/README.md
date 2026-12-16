@@ -2,14 +2,17 @@
 
 ## Challenge overview
 
-**Room:** 
+**Room:** Footprints in the Snow
 
-**Topic:** 
+**Topic:** Log Analysis
 
 **Difficulty:** easy
 
 **Date completed:** 16 December 2026
 
 ## Objectives ##
-- 
-## What I learned / Personal reflections
+- Understand what SSH is and how remote authentication works
+- Learn how attackers perform password brute-force attacks against SSH services
+- Recognise brute-force activity inside authentication logs
+- Understand how to defend SSH servers against password attacks
+##
