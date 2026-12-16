@@ -15,4 +15,5 @@
 - Learn how attackers perform password brute-force attacks against SSH services
 - Recognise brute-force activity inside authentication logs
 - Understand how to defend SSH servers against password attacks
+# Study notes
 ##
