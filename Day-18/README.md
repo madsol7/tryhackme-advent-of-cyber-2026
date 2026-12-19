@@ -15,7 +15,7 @@
 - Learn why LOTL attacks evade traditional antivirus and blend into normal admin activity.
 - Analyze Sysmon logs to reconstruct a fileless attack chain from execution to download to persistence.
 # Study notes
-## keyword 
+## keywords
 EDR - Endpoint detection and response (EDR) is a series of tools that monitor devices for activity that could indicate a threat.
 Living Off the Land (LOTL)- using legitimate, pre-installed, trusted operating system processes, often called 
 LOLBins (Living Off the Land Binaries), to execute malicious code, move inside the network, or exfiltrate data, instead of bringing in custom malware
